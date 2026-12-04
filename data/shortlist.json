@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T18:47:00+00:00",
+  "generated_at": "2026-12-04T23:49:17+00:00",
   "meta": {
-    "scanned_at": "2026-12-03T18:47:00+00:00",
+    "scanned_at": "2026-12-04T23:49:17+00:00",
     "origins": 90,
     "tier": 2,
     "mode": "both",
-    "options_considered": 45156,
+    "options_considered": 39709,
     "prior_all_time_low_usd": 352
   },
   "traveler_constraints": {
@@ -35,50 +35,46 @@
   "picks": {
     "cheapest": {
       "rank": 1,
-      "all_in_usd": 415,
-      "route": "IAH<->GUA",
-      "dates": "2027-01-13 -> 2027-02-03",
-      "trip_days": 21,
-      "preference_score": 34
+      "all_in_usd": 458,
+      "route": "PIT->GUA / GUA->AUS",
+      "dates": "2027-01-06 -> 2027-02-03",
+      "trip_days": 28,
+      "preference_score": 25
     },
     "best_preference_match": {
       "rank": 26,
-      "all_in_usd": 660,
+      "all_in_usd": 762,
       "route": "DEN<->GUA",
-      "dates": "2026-12-04 -> 2026-12-25",
+      "dates": "2026-12-05 -> 2026-12-26",
       "trip_days": 21,
       "preference_score": 100
     },
     "best_value_within_premium": {
-      "rank": 15,
-      "all_in_usd": 483,
-      "route": "IAH<->GUA",
-      "dates": "2026-12-04 -> 2026-12-25",
-      "trip_days": 21,
-      "preference_score": 84
-    },
-    "cheapest_touching_home_airport": {
-      "rank": 25,
-      "all_in_usd": 558,
+      "rank": 16,
+      "all_in_usd": 514,
       "route": "DEN<->GUA",
-      "dates": "2026-12-31 -> 2027-01-21",
+      "dates": "2027-01-13 -> 2027-02-03",
       "trip_days": 21,
       "preference_score": 50
     },
-    "premium_for_preference_usd": 245
+    "cheapest_touching_home_airport": {
+      "rank": 16,
+      "all_in_usd": 514,
+      "route": "DEN<->GUA",
+      "dates": "2027-01-13 -> 2027-02-03",
+      "trip_days": 21,
+      "preference_score": 50
+    },
+    "premium_for_preference_usd": 304
   },
   "airlines_seen": [
     "American",
-    "Avianca",
-    "COPA",
     "Delta",
     "Frontier",
     "United"
   ],
   "airlines_needing_policy_lookup": [
     "American",
-    "Avianca",
-    "COPA",
     "Delta",
     "Frontier",
     "United"
@@ -87,140 +83,16 @@
   "options": [
     {
       "rank": 1,
-      "kind": "roundtrip",
-      "route": "IAH<->GUA",
-      "origin": "IAH",
-      "return_airport": "IAH",
-      "depart_date": "2027-01-13",
-      "return_date": "2027-02-03",
-      "trip_days": 21,
-      "fare_usd": 289,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 415,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 34,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "within 1000mi of DEN (862mi/862mi)",
-        "21 days"
-      ],
-      "preference_missed": [
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 953,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "21d-in-band",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "IAH",
-          "to_airport": "MCO",
-          "depart": "2027-01-13T11:07",
-          "arrive": "2027-01-13T14:37",
-          "duration_min": 150,
-          "plane": "Airbus A320neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-14T06:30",
-          "arrive": "2027-01-14T08:43",
-          "duration_min": 193,
-          "plane": "Airbus A321neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDSUFIcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNJQUhCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 2,
-      "kind": "roundtrip",
-      "route": "IAH<->GUA",
-      "origin": "IAH",
-      "return_airport": "IAH",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-02-03",
-      "trip_days": 28,
-      "fare_usd": 300,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 426,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 34,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "within 1000mi of DEN (862mi/862mi)",
-        "28 days"
-      ],
-      "preference_missed": [
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 827,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "28d-in-band",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "IAH",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T13:19",
-          "arrive": "2027-01-06T16:43",
-          "duration_min": 144,
-          "plane": "Airbus A320neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDSUFIcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNJQUhCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 3,
       "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->AUS",
-      "origin": "ATL",
+      "route": "PIT->GUA / GUA->AUS",
+      "origin": "PIT",
       "return_airport": "AUS",
       "depart_date": "2027-01-06",
       "return_date": "2027-02-03",
       "trip_days": 28,
-      "fare_usd": 311,
+      "fare_usd": 332,
       "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 437,
+      "estimated_all_in_usd": 458,
       "bag_estimate_confidence": "stale",
       "free_carryon_included": false,
       "baggage_notes": [
@@ -229,7 +101,7 @@
       "preference_score": 25,
       "preference_label": "cheapest-only",
       "preference_matched": [
-        "within 1000mi of DEN (1196mi/776mi)",
+        "within 1000mi of DEN (1286mi/776mi)",
         "28 days"
       ],
       "preference_missed": [
@@ -251,12 +123,12 @@
       ],
       "outbound_legs": [
         {
-          "from_airport": "ATL",
+          "from_airport": "PIT",
           "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
         },
         {
           "from_airport": "MCO",
@@ -285,11 +157,406 @@
           "plane": "Airbus A321neo"
         }
       ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
       "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDNqBRIDR1VBcgUSA0FVU0IBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
+      "rank": 2,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->BOS",
+      "origin": "PIT",
+      "return_airport": "BOS",
+      "depart_date": "2027-01-06",
+      "return_date": "2027-01-29",
+      "trip_days": 23,
+      "fare_usd": 337,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 463,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "23 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1286mi/1749mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 850,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "23d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-07T06:30",
+          "arrive": "2027-01-07T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2027-01-29T13:10",
+          "arrive": "2027-01-29T17:16",
+          "duration_min": 186,
+          "plane": "Airbus A321"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "BOS",
+          "depart": "2027-01-30T06:01",
+          "arrive": "2027-01-30T09:10",
+          "duration_min": 189,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjlqBRIDR1VBcgUSA0JPU0IBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 3,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->BDL",
+      "origin": "PIT",
+      "return_airport": "BDL",
+      "depart_date": "2027-01-06",
+      "return_date": "2027-01-27",
+      "trip_days": 21,
+      "fare_usd": 339,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 465,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "21 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1286mi/1667mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 1417,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "21d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-07T06:30",
+          "arrive": "2027-01-07T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2027-01-27T13:10",
+          "arrive": "2027-01-27T17:16",
+          "duration_min": 186,
+          "plane": "Airbus A321neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "BDL",
+          "depart": "2027-01-28T16:53",
+          "arrive": "2027-01-28T19:51",
+          "duration_min": 178,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjdqBRIDR1VBcgUSA0JETEIBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
       "rank": 4,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->AUS",
+      "origin": "PIT",
+      "return_airport": "AUS",
+      "depart_date": "2027-01-09",
+      "return_date": "2027-02-03",
+      "trip_days": 25,
+      "fare_usd": 342,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 468,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 25,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "within 1000mi of DEN (1286mi/776mi)",
+        "25 days"
+      ],
+      "preference_missed": [
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 1425,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "25d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-09T13:44",
+          "arrive": "2027-01-09T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-10T06:30",
+          "arrive": "2027-01-10T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2027-02-03T13:10",
+          "arrive": "2027-02-03T17:16",
+          "duration_min": 186,
+          "plane": "Airbus A321neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "AUS",
+          "depart": "2027-02-04T17:01",
+          "arrive": "2027-02-04T19:13",
+          "duration_min": 192,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDlqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDNqBRIDR1VBcgUSA0FVU0IBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 5,
+      "kind": "two-one-ways",
+      "route": "ORF->GUA / GUA->AUS",
+      "origin": "ORF",
+      "return_airport": "AUS",
+      "depart_date": "2027-01-09",
+      "return_date": "2027-02-03",
+      "trip_days": 25,
+      "fare_usd": 342,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 468,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 25,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "within 1000mi of DEN (1549mi/776mi)",
+        "25 days"
+      ],
+      "preference_missed": [
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 1425,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "25d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "ORF",
+          "to_airport": "MCO",
+          "depart": "2027-01-09T12:20",
+          "arrive": "2027-01-09T14:33",
+          "duration_min": 133,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-10T06:30",
+          "arrive": "2027-01-10T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2027-02-03T13:10",
+          "arrive": "2027-02-03T17:16",
+          "duration_min": 186,
+          "plane": "Airbus A321neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "AUS",
+          "depart": "2027-02-04T17:01",
+          "arrive": "2027-02-04T19:13",
+          "duration_min": 192,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDlqBRIDT1JGcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDNqBRIDR1VBcgUSA0FVU0IBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 6,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->ATL",
+      "origin": "PIT",
+      "return_airport": "ATL",
+      "depart_date": "2027-01-06",
+      "return_date": "2027-02-03",
+      "trip_days": 28,
+      "fare_usd": 346,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 472,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "28 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1286mi/1196mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 864,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "28d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-07T06:30",
+          "arrive": "2027-01-07T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2027-02-03T13:10",
+          "arrive": "2027-02-03T17:16",
+          "duration_min": 186,
+          "plane": "Airbus A321neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "ATL",
+          "depart": "2027-02-04T07:40",
+          "arrive": "2027-02-04T09:50",
+          "duration_min": 130,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDNqBRIDR1VBcgUSA0FUTEIBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 7,
       "kind": "two-one-ways",
       "route": "IAH->GUA / GUA->AUS",
       "origin": "IAH",
@@ -297,9 +564,9 @@
       "depart_date": "2027-01-13",
       "return_date": "2027-02-03",
       "trip_days": 21,
-      "fare_usd": 311,
+      "fare_usd": 346,
       "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 437,
+      "estimated_all_in_usd": 472,
       "bag_estimate_confidence": "stale",
       "free_carryon_included": false,
       "baggage_notes": [
@@ -368,590 +635,7 @@
       "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDNqBRIDR1VBcgUSA0FVU0IBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
-      "rank": 5,
-      "kind": "roundtrip",
-      "route": "ATL<->GUA",
-      "origin": "ATL",
-      "return_airport": "ATL",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-02-03",
-      "trip_days": 28,
-      "fare_usd": 315,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 441,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "28 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1196mi/1196mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 414,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "28d-in-band",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNBVExCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 6,
-      "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->BOS",
-      "origin": "ATL",
-      "return_airport": "BOS",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-01-29",
-      "trip_days": 23,
-      "fare_usd": 316,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 442,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "23 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1196mi/1749mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 765,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "23d-in-band",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "MCO",
-          "depart": "2027-01-29T13:10",
-          "arrive": "2027-01-29T17:16",
-          "duration_min": 186,
-          "plane": "Airbus A321"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "BOS",
-          "depart": "2027-01-30T06:01",
-          "arrive": "2027-01-30T09:10",
-          "duration_min": 189,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjlqBRIDR1VBcgUSA0JPU0IBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 7,
-      "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->RDU",
-      "origin": "ATL",
-      "return_airport": "RDU",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-01-29",
-      "trip_days": 23,
-      "fare_usd": 316,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 442,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "23 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1196mi/1432mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 998,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "23d-in-band",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "MCO",
-          "depart": "2027-01-29T13:10",
-          "arrive": "2027-01-29T17:16",
-          "duration_min": 186,
-          "plane": "Airbus A321"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "RDU",
-          "depart": "2027-01-30T09:54",
-          "arrive": "2027-01-30T11:49",
-          "duration_min": 115,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjlqBRIDR1VBcgUSA1JEVUIBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
       "rank": 8,
-      "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->BOS",
-      "origin": "ATL",
-      "return_airport": "BOS",
-      "depart_date": "2027-01-05",
-      "return_date": "2027-01-29",
-      "trip_days": 24,
-      "fare_usd": 316,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 442,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "24 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1196mi/1749mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 765,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "24d-in-band",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "IAH",
-          "depart": "2027-01-05T21:05",
-          "arrive": "2027-01-05T22:22",
-          "duration_min": 137,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "IAH",
-          "to_airport": "GUA",
-          "depart": "2027-01-06T07:33",
-          "arrive": "2027-01-06T10:27",
-          "duration_min": 174,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "MCO",
-          "depart": "2027-01-29T13:10",
-          "arrive": "2027-01-29T17:16",
-          "duration_min": 186,
-          "plane": "Airbus A321"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "BOS",
-          "depart": "2027-01-30T06:01",
-          "arrive": "2027-01-30T09:10",
-          "duration_min": 189,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDVqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjlqBRIDR1VBcgUSA0JPU0IBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 9,
-      "kind": "roundtrip",
-      "route": "DFW<->GUA",
-      "origin": "DFW",
-      "return_airport": "DFW",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-02-03",
-      "trip_days": 28,
-      "fare_usd": 320,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 446,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 34,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "within 1000mi of DEN (640mi/640mi)",
-        "28 days"
-      ],
-      "preference_missed": [
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 798,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "28d-in-band",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "DFW",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T13:28",
-          "arrive": "2027-01-06T17:12",
-          "duration_min": 164,
-          "plane": "Airbus A320neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDREZXcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNERldCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 10,
-      "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->MSY",
-      "origin": "ATL",
-      "return_airport": "MSY",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-01-26",
-      "trip_days": 20,
-      "fare_usd": 351,
-      "estimated_bag_usd": 108,
-      "estimated_all_in_usd": 459,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
-        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare."
-      ],
-      "preference_score": 0,
-      "preference_label": "cheapest-only",
-      "preference_matched": [],
-      "preference_missed": [
-        "far from DEN (1196mi/1061mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve",
-        "20 days, outside 21-28"
-      ],
-      "airlines": [
-        "Frontier",
-        "United"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 414,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "short-20d",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "IAH",
-          "depart": "2027-01-26T02:10",
-          "arrive": "2027-01-26T05:04",
-          "duration_min": 174,
-          "plane": "Boeing 737"
-        },
-        {
-          "from_airport": "IAH",
-          "to_airport": "MSY",
-          "depart": "2027-01-26T09:42",
-          "arrive": "2027-01-26T11:04",
-          "duration_min": 82,
-          "plane": "Boeing 737"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjZqBRIDR1VBcgUSA01TWUIBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 11,
-      "kind": "two-one-ways",
-      "route": "ATL->GUA / GUA->MSY",
-      "origin": "ATL",
-      "return_airport": "MSY",
-      "depart_date": "2027-01-06",
-      "return_date": "2027-01-28",
-      "trip_days": 22,
-      "fare_usd": 347,
-      "estimated_bag_usd": 113,
-      "estimated_all_in_usd": 460,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
-        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "22 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1196mi/1061mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier",
-        "American"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 1244,
-      "overnight_layover": true,
-      "all_december": false,
-      "tags": [
-        "22d-in-band",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "ATL",
-          "to_airport": "MCO",
-          "depart": "2027-01-06T22:05",
-          "arrive": "2027-01-06T23:36",
-          "duration_min": 91,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MCO",
-          "to_airport": "GUA",
-          "depart": "2027-01-07T06:30",
-          "arrive": "2027-01-07T08:40",
-          "duration_min": 190,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "DFW",
-          "depart": "2027-01-28T06:50",
-          "arrive": "2027-01-28T10:37",
-          "duration_min": 227,
-          "plane": "Boeing 737"
-        },
-        {
-          "from_airport": "DFW",
-          "to_airport": "MSY",
-          "depart": "2027-01-29T07:21",
-          "arrive": "2027-01-29T08:52",
-          "duration_min": 91,
-          "plane": "Airbus A319"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDQVRMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjhqBRIDR1VBcgUSA01TWUIBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 12,
-      "kind": "roundtrip",
-      "route": "RDU<->GUA",
-      "origin": "RDU",
-      "return_airport": "RDU",
-      "depart_date": "2027-01-08",
-      "return_date": "2027-02-03",
-      "trip_days": 26,
-      "fare_usd": 339,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 465,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
-      "preference_matched": [
-        "26 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1432mi/1432mi)",
-        "not entirely in December",
-        "misses Christmas Day",
-        "home on/after New Year's Eve"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 235,
-      "overnight_layover": false,
-      "all_december": false,
-      "tags": [
-        "26d-in-band",
-        "1-stop"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "RDU",
-          "to_airport": "MIA",
-          "depart": "2027-01-08T10:42",
-          "arrive": "2027-01-08T13:04",
-          "duration_min": 142,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MIA",
-          "to_airport": "GUA",
-          "depart": "2027-01-08T16:59",
-          "arrive": "2027-01-08T18:54",
-          "duration_min": 175,
-          "plane": "Airbus A321neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDhqBRIDUkRVcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNSRFVCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 13,
       "kind": "roundtrip",
       "route": "TPA<->GUA",
       "origin": "TPA",
@@ -982,21 +666,20 @@
         "United"
       ],
       "total_stops": 1,
-      "max_layover_min": 512,
-      "overnight_layover": true,
+      "max_layover_min": 203,
+      "overnight_layover": false,
       "all_december": false,
       "tags": [
         "21d-in-band",
-        "1-stop",
-        "overnight-layover"
+        "1-stop"
       ],
       "outbound_legs": [
         {
           "from_airport": "TPA",
           "to_airport": "IAH",
-          "depart": "2026-12-31T06:30",
-          "arrive": "2026-12-31T08:11",
-          "duration_min": 161,
+          "depart": "2026-12-31T11:40",
+          "arrive": "2026-12-31T13:20",
+          "duration_min": 160,
           "plane": "Boeing 737"
         },
         {
@@ -1013,7 +696,7 @@
       "booking_url_inbound": ""
     },
     {
-      "rank": 14,
+      "rank": 9,
       "kind": "roundtrip",
       "route": "TPA<->GUA",
       "origin": "TPA",
@@ -1021,9 +704,9 @@
       "depart_date": "2026-12-31",
       "return_date": "2027-01-22",
       "trip_days": 22,
-      "fare_usd": 388,
+      "fare_usd": 383,
       "estimated_bag_usd": 90,
-      "estimated_all_in_usd": 478,
+      "estimated_all_in_usd": 473,
       "bag_estimate_confidence": "stale",
       "free_carryon_included": false,
       "baggage_notes": [
@@ -1074,89 +757,26 @@
       "booking_url_inbound": ""
     },
     {
-      "rank": 15,
-      "kind": "roundtrip",
-      "route": "IAH<->GUA",
-      "origin": "IAH",
-      "return_airport": "IAH",
-      "depart_date": "2026-12-04",
-      "return_date": "2026-12-25",
-      "trip_days": 21,
-      "fare_usd": 357,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 483,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 84,
-      "preference_label": "close",
-      "preference_matched": [
-        "within 1000mi of DEN (862mi/862mi)",
-        "entirely in December",
-        "includes Christmas Day",
-        "home before New Year's Eve",
-        "21 days"
-      ],
-      "preference_missed": [],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 1301,
-      "overnight_layover": true,
-      "all_december": true,
-      "tags": [
-        "pref-close",
-        "all-december",
-        "21d-in-band",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "IAH",
-          "to_airport": "MIA",
-          "depart": "2026-12-04T10:47",
-          "arrive": "2026-12-04T14:19",
-          "duration_min": 152,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MIA",
-          "to_airport": "GUA",
-          "depart": "2026-12-05T12:00",
-          "arrive": "2026-12-05T14:06",
-          "duration_min": 186,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDSUFIcgUSA0dVQRoaEgoyMDI2LTEyLTI1agUSA0dVQXIFEgNJQUhCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 16,
+      "rank": 10,
       "kind": "roundtrip",
       "route": "TPA<->GUA",
       "origin": "TPA",
       "return_airport": "TPA",
-      "depart_date": "2027-01-15",
-      "return_date": "2027-02-05",
-      "trip_days": 21,
+      "depart_date": "2026-12-31",
+      "return_date": "2027-01-25",
+      "trip_days": 25,
       "fare_usd": 383,
-      "estimated_bag_usd": 100,
-      "estimated_all_in_usd": 483,
+      "estimated_bag_usd": 90,
+      "estimated_all_in_usd": 473,
       "bag_estimate_confidence": "stale",
-      "free_carryon_included": true,
+      "free_carryon_included": false,
       "baggage_notes": [
-        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18."
+        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare."
       ],
       "preference_score": 15,
       "preference_label": "cheapest-only",
       "preference_matched": [
-        "21 days"
+        "25 days"
       ],
       "preference_missed": [
         "far from DEN (1505mi/1505mi)",
@@ -1165,63 +785,60 @@
         "home on/after New Year's Eve"
       ],
       "airlines": [
-        "American"
+        "United"
       ],
       "total_stops": 1,
-      "max_layover_min": 647,
-      "overnight_layover": true,
+      "max_layover_min": 203,
+      "overnight_layover": false,
       "all_december": false,
       "tags": [
-        "free-carryon",
-        "21d-in-band",
-        "1-stop",
-        "overnight-layover"
+        "25d-in-band",
+        "1-stop"
       ],
       "outbound_legs": [
         {
           "from_airport": "TPA",
-          "to_airport": "MIA",
-          "depart": "2027-01-15T07:00",
-          "arrive": "2027-01-15T08:13",
-          "duration_min": 73,
+          "to_airport": "IAH",
+          "depart": "2026-12-31T11:40",
+          "arrive": "2026-12-31T13:20",
+          "duration_min": 160,
           "plane": "Boeing 737"
         },
         {
-          "from_airport": "MIA",
+          "from_airport": "IAH",
           "to_airport": "GUA",
-          "depart": "2027-01-15T19:00",
-          "arrive": "2027-01-15T20:59",
-          "duration_min": 179,
-          "plane": "Boeing 737"
+          "depart": "2026-12-31T16:43",
+          "arrive": "2026-12-31T19:39",
+          "duration_min": 176,
+          "plane": "Boeing 737MAX 8 Passenger"
         }
       ],
       "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTVqBRIDVFBBcgUSA0dVQRoaEgoyMDI3LTAyLTA1agUSA0dVQXIFEgNUUEFCAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMzFqBRIDVFBBcgUSA0dVQRoaEgoyMDI3LTAxLTI1agUSA0dVQXIFEgNUUEFCAQFIAZgBAQ==&hl=en-US&curr=USD",
       "booking_url_inbound": ""
     },
     {
-      "rank": 17,
-      "kind": "two-one-ways",
-      "route": "IAH->GUA / GUA->TPA",
+      "rank": 11,
+      "kind": "roundtrip",
+      "route": "IAH<->GUA",
       "origin": "IAH",
-      "return_airport": "TPA",
+      "return_airport": "IAH",
       "depart_date": "2027-01-13",
-      "return_date": "2027-02-04",
-      "trip_days": 22,
-      "fare_usd": 377,
-      "estimated_bag_usd": 108,
-      "estimated_all_in_usd": 485,
+      "return_date": "2027-02-03",
+      "trip_days": 21,
+      "fare_usd": 348,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 474,
       "bag_estimate_confidence": "stale",
       "free_carryon_included": false,
       "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
-        "Delta: First checked bag US-Central America $45, second $55; can vary by specific route. Delta permits a full carry-on plus personal item on Basic Economy. Re-verify the carry-on rule at booking, it is the least well sourced field here."
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
       ],
-      "preference_score": 25,
+      "preference_score": 34,
       "preference_label": "cheapest-only",
       "preference_matched": [
-        "within 1000mi of DEN (862mi/1505mi)",
-        "22 days"
+        "within 1000mi of DEN (862mi/862mi)",
+        "21 days"
       ],
       "preference_missed": [
         "not entirely in December",
@@ -1229,17 +846,16 @@
         "home on/after New Year's Eve"
       ],
       "airlines": [
-        "Frontier",
-        "Delta"
+        "Frontier"
       ],
-      "total_stops": 2,
+      "total_stops": 1,
       "max_layover_min": 953,
       "overnight_layover": true,
       "all_december": false,
       "tags": [
-        "22d-in-band",
-        "overnight-layover",
-        "open-jaw"
+        "21d-in-band",
+        "1-stop",
+        "overnight-layover"
       ],
       "outbound_legs": [
         {
@@ -1259,321 +875,236 @@
           "plane": "Airbus A321neo"
         }
       ],
+      "inbound_legs": [],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDSUFIcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNJQUhCAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_inbound": ""
+    },
+    {
+      "rank": 12,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->MSY",
+      "origin": "PIT",
+      "return_airport": "MSY",
+      "depart_date": "2027-01-06",
+      "return_date": "2027-01-26",
+      "trip_days": 20,
+      "fare_usd": 372,
+      "estimated_bag_usd": 108,
+      "estimated_all_in_usd": 480,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
+        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare."
+      ],
+      "preference_score": 0,
+      "preference_label": "cheapest-only",
+      "preference_matched": [],
+      "preference_missed": [
+        "far from DEN (1286mi/1061mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve",
+        "20 days, outside 21-28"
+      ],
+      "airlines": [
+        "Frontier",
+        "United"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 850,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "short-20d",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-07T06:30",
+          "arrive": "2027-01-07T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A320neo"
+        }
+      ],
       "inbound_legs": [
         {
           "from_airport": "GUA",
-          "to_airport": "ATL",
-          "depart": "2027-02-04T15:20",
-          "arrive": "2027-02-04T19:50",
-          "duration_min": 210,
-          "plane": "Boeing 757"
+          "to_airport": "IAH",
+          "depart": "2027-01-26T02:10",
+          "arrive": "2027-01-26T05:04",
+          "duration_min": 174,
+          "plane": "Boeing 737"
         },
         {
-          "from_airport": "ATL",
-          "to_airport": "TPA",
-          "depart": "2027-02-05T07:45",
-          "arrive": "2027-02-05T09:15",
-          "duration_min": 90,
-          "plane": "Airbus A321"
+          "from_airport": "IAH",
+          "to_airport": "MSY",
+          "depart": "2027-01-26T09:42",
+          "arrive": "2027-01-26T11:04",
+          "duration_min": 82,
+          "plane": "Boeing 737"
         }
       ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDSUFIcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDRqBRIDR1VBcgUSA1RQQUIBAUgBmAEC&hl=en-US&curr=USD"
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjZqBRIDR1VBcgUSA01TWUIBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
-      "rank": 18,
+      "rank": 13,
+      "kind": "two-one-ways",
+      "route": "PIT->GUA / GUA->MSY",
+      "origin": "PIT",
+      "return_airport": "MSY",
+      "depart_date": "2027-01-06",
+      "return_date": "2027-01-28",
+      "trip_days": 22,
+      "fare_usd": 368,
+      "estimated_bag_usd": 113,
+      "estimated_all_in_usd": 481,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
+        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18."
+      ],
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "22 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1286mi/1061mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier",
+        "American"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 1244,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "22d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "PIT",
+          "to_airport": "MCO",
+          "depart": "2027-01-06T13:44",
+          "arrive": "2027-01-06T16:20",
+          "duration_min": 156,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-07T06:30",
+          "arrive": "2027-01-07T08:40",
+          "duration_min": 190,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "DFW",
+          "depart": "2027-01-28T06:50",
+          "arrive": "2027-01-28T10:37",
+          "duration_min": 227,
+          "plane": "Boeing 737"
+        },
+        {
+          "from_airport": "DFW",
+          "to_airport": "MSY",
+          "depart": "2027-01-29T07:21",
+          "arrive": "2027-01-29T08:52",
+          "duration_min": 91,
+          "plane": "Airbus A319"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDZqBRIDUElUcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjhqBRIDR1VBcgUSA01TWUIBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 14,
       "kind": "roundtrip",
-      "route": "MCO<->GUA",
-      "origin": "MCO",
-      "return_airport": "MCO",
-      "depart_date": "2026-12-03",
-      "return_date": "2026-12-24",
-      "trip_days": 21,
-      "fare_usd": 440,
-      "estimated_bag_usd": 60,
-      "estimated_all_in_usd": 500,
+      "route": "BOS<->GUA",
+      "origin": "BOS",
+      "return_airport": "BOS",
+      "depart_date": "2027-01-03",
+      "return_date": "2027-01-29",
+      "trip_days": 26,
+      "fare_usd": 390,
+      "estimated_bag_usd": 100,
+      "estimated_all_in_usd": 490,
       "bag_estimate_confidence": "stale",
       "free_carryon_included": true,
       "baggage_notes": [
-        "COPA Airlines: STRONG VALUE. Economy Basic has no free checked bag but an added bag is only ~$30 online (vs $45-50 on US legacy carriers). Economy Classic INCLUDES one free checked bag - if Classic costs less than ~$30 more than Basic, take Classic. Free 10kg carry-on AND personal item on every fare including Basic. Checked allowance 23kg/50lb."
+        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18."
       ],
-      "preference_score": 50,
-      "preference_label": "partial",
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
       "preference_matched": [
-        "entirely in December",
-        "home before New Year's Eve",
-        "21 days"
+        "26 days"
       ],
       "preference_missed": [
-        "far from DEN (1544mi/1544mi)",
-        "misses Christmas Day"
+        "far from DEN (1749mi/1749mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
       ],
       "airlines": [
-        "COPA"
+        "American"
       ],
       "total_stops": 1,
-      "max_layover_min": 708,
+      "max_layover_min": 509,
       "overnight_layover": true,
-      "all_december": true,
+      "all_december": false,
       "tags": [
         "free-carryon",
-        "all-december",
-        "21d-in-band",
+        "26d-in-band",
         "1-stop",
         "overnight-layover"
       ],
       "outbound_legs": [
         {
-          "from_airport": "MCO",
-          "to_airport": "PTY",
-          "depart": "2026-12-03T16:59",
-          "arrive": "2026-12-03T20:27",
-          "duration_min": 208,
-          "plane": "Boeing 737MAX 8 Passenger"
+          "from_airport": "BOS",
+          "to_airport": "DFW",
+          "depart": "2027-01-03T07:00",
+          "arrive": "2027-01-03T10:42",
+          "duration_min": 282,
+          "plane": "Airbus A321"
         },
         {
-          "from_airport": "PTY",
+          "from_airport": "DFW",
           "to_airport": "GUA",
-          "depart": "2026-12-04T08:15",
-          "arrive": "2026-12-04T09:40",
-          "duration_min": 145,
-          "plane": "Boeing 737MAX 8 Passenger"
+          "depart": "2027-01-03T19:11",
+          "arrive": "2027-01-03T22:29",
+          "duration_min": 198,
+          "plane": "Boeing 737"
         }
       ],
       "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDNqBRIDTUNPcgUSA0dVQRoaEgoyMDI2LTEyLTI0agUSA0dVQXIFEgNNQ09CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDNqBRIDQk9TcgUSA0dVQRoaEgoyMDI3LTAxLTI5agUSA0dVQXIFEgNCT1NCAQFIAZgBAQ==&hl=en-US&curr=USD",
       "booking_url_inbound": ""
     },
     {
-      "rank": 19,
-      "kind": "roundtrip",
-      "route": "IAH<->GUA",
-      "origin": "IAH",
-      "return_airport": "IAH",
-      "depart_date": "2026-12-04",
-      "return_date": "2026-12-23",
-      "trip_days": 19,
-      "fare_usd": 374,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 500,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 54,
-      "preference_label": "partial",
-      "preference_matched": [
-        "within 1000mi of DEN (862mi/862mi)",
-        "entirely in December",
-        "home before New Year's Eve"
-      ],
-      "preference_missed": [
-        "misses Christmas Day",
-        "19 days, outside 21-28"
-      ],
-      "airlines": [
-        "Frontier"
-      ],
-      "total_stops": 1,
-      "max_layover_min": 1301,
-      "overnight_layover": true,
-      "all_december": true,
-      "tags": [
-        "all-december",
-        "short-19d",
-        "1-stop",
-        "overnight-layover"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "IAH",
-          "to_airport": "MIA",
-          "depart": "2026-12-04T10:47",
-          "arrive": "2026-12-04T14:19",
-          "duration_min": 152,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "MIA",
-          "to_airport": "GUA",
-          "depart": "2026-12-05T12:00",
-          "arrive": "2026-12-05T14:06",
-          "duration_min": 186,
-          "plane": "Airbus A320neo"
-        }
-      ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDSUFIcgUSA0dVQRoaEgoyMDI2LTEyLTIzagUSA0dVQXIFEgNJQUhCAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
-    },
-    {
-      "rank": 20,
-      "kind": "two-one-ways",
-      "route": "CMH->GUA / GUA->ATL",
-      "origin": "CMH",
-      "return_airport": "ATL",
-      "depart_date": "2026-12-04",
-      "return_date": "2026-12-25",
-      "trip_days": 21,
-      "fare_usd": 394,
-      "estimated_bag_usd": 108,
-      "estimated_all_in_usd": 502,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare.",
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 65,
-      "preference_label": "close",
-      "preference_matched": [
-        "entirely in December",
-        "includes Christmas Day",
-        "home before New Year's Eve",
-        "21 days"
-      ],
-      "preference_missed": [
-        "far from DEN (1151mi/1196mi)"
-      ],
-      "airlines": [
-        "United",
-        "Frontier"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 683,
-      "overnight_layover": true,
-      "all_december": true,
-      "tags": [
-        "pref-close",
-        "all-december",
-        "21d-in-band",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "CMH",
-          "to_airport": "IAD",
-          "depart": "2026-12-04T06:00",
-          "arrive": "2026-12-04T07:24",
-          "duration_min": 84,
-          "plane": "Embraer 175"
-        },
-        {
-          "from_airport": "IAD",
-          "to_airport": "GUA",
-          "depart": "2026-12-04T17:43",
-          "arrive": "2026-12-04T21:25",
-          "duration_min": 282,
-          "plane": "Boeing 737MAX 8 Passenger"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "IAH",
-          "depart": "2026-12-25T16:09",
-          "arrive": "2026-12-25T19:13",
-          "duration_min": 184,
-          "plane": "Airbus A321neo"
-        },
-        {
-          "from_airport": "IAH",
-          "to_airport": "ATL",
-          "depart": "2026-12-26T06:36",
-          "arrive": "2026-12-26T09:59",
-          "duration_min": 143,
-          "plane": "Airbus A321neo"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDQ01IcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjVqBRIDR1VBcgUSA0FUTEIBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 21,
-      "kind": "two-one-ways",
-      "route": "CMH->GUA / GUA->MCO",
-      "origin": "CMH",
-      "return_airport": "MCO",
-      "depart_date": "2026-12-04",
-      "return_date": "2026-12-23",
-      "trip_days": 19,
-      "fare_usd": 397,
-      "estimated_bag_usd": 108,
-      "estimated_all_in_usd": 505,
-      "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
-      "baggage_notes": [
-        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare.",
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
-      ],
-      "preference_score": 35,
-      "preference_label": "partial",
-      "preference_matched": [
-        "entirely in December",
-        "home before New Year's Eve"
-      ],
-      "preference_missed": [
-        "far from DEN (1151mi/1544mi)",
-        "misses Christmas Day",
-        "19 days, outside 21-28"
-      ],
-      "airlines": [
-        "United",
-        "Frontier"
-      ],
-      "total_stops": 2,
-      "max_layover_min": 619,
-      "overnight_layover": true,
-      "all_december": true,
-      "tags": [
-        "all-december",
-        "short-19d",
-        "overnight-layover",
-        "open-jaw"
-      ],
-      "outbound_legs": [
-        {
-          "from_airport": "CMH",
-          "to_airport": "IAD",
-          "depart": "2026-12-04T06:00",
-          "arrive": "2026-12-04T07:24",
-          "duration_min": 84,
-          "plane": "Embraer 175"
-        },
-        {
-          "from_airport": "IAD",
-          "to_airport": "GUA",
-          "depart": "2026-12-04T17:43",
-          "arrive": "2026-12-04T21:25",
-          "duration_min": 282,
-          "plane": "Boeing 737MAX 8 Passenger"
-        }
-      ],
-      "inbound_legs": [
-        {
-          "from_airport": "GUA",
-          "to_airport": "IAH",
-          "depart": "2026-12-23T16:05",
-          "arrive": "2026-12-23T19:09",
-          "duration_min": 184,
-          "plane": "Airbus A320neo"
-        },
-        {
-          "from_airport": "IAH",
-          "to_airport": "MCO",
-          "depart": "2026-12-24T05:01",
-          "arrive": "2026-12-24T08:24",
-          "duration_min": 143,
-          "plane": "Airbus A321neo"
-        }
-      ],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDQ01IcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
-      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDR1VBcgUSA01DT0IBAUgBmAEC&hl=en-US&curr=USD"
-    },
-    {
-      "rank": 22,
+      "rank": 15,
       "kind": "two-one-ways",
       "route": "JAX->GUA / GUA->MSY",
       "origin": "JAX",
@@ -1617,16 +1148,16 @@
         {
           "from_airport": "JAX",
           "to_airport": "IAH",
-          "depart": "2026-12-31T07:03",
-          "arrive": "2026-12-31T08:45",
+          "depart": "2026-12-31T17:26",
+          "arrive": "2026-12-31T19:08",
           "duration_min": 162,
-          "plane": "Boeing 737MAX 9 Passenger"
+          "plane": "Boeing 737MAX 8 Passenger"
         },
         {
           "from_airport": "IAH",
           "to_airport": "GUA",
-          "depart": "2026-12-31T16:43",
-          "arrive": "2026-12-31T19:39",
+          "depart": "2026-12-31T20:04",
+          "arrive": "2026-12-31T23:00",
           "duration_min": 176,
           "plane": "Boeing 737MAX 8 Passenger"
         }
@@ -1653,69 +1184,435 @@
       "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjBqBRIDR1VBcgUSA01TWUIBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
-      "rank": 23,
+      "rank": 16,
       "kind": "roundtrip",
-      "route": "MCO<->GUA",
-      "origin": "MCO",
-      "return_airport": "MCO",
-      "depart_date": "2026-12-31",
-      "return_date": "2027-01-21",
+      "route": "DEN<->GUA",
+      "origin": "DEN",
+      "return_airport": "DEN",
+      "depart_date": "2027-01-13",
+      "return_date": "2027-02-03",
       "trip_days": 21,
-      "fare_usd": 414,
-      "estimated_bag_usd": 100,
+      "fare_usd": 388,
+      "estimated_bag_usd": 126,
       "estimated_all_in_usd": 514,
       "bag_estimate_confidence": "stale",
-      "free_carryon_included": true,
+      "free_carryon_included": false,
       "baggage_notes": [
-        "Avianca: Light/XS/S fares include NO free checked bag; first bag ~$50 added online 48h+ before departure, rising to ~$120 at the airport. Since 2026-01-27 Basic includes a free 10kg carry-on on international routes. Book bags online early - the airport price is more than double."
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
       ],
-      "preference_score": 15,
-      "preference_label": "cheapest-only",
+      "preference_score": 50,
+      "preference_label": "partial",
       "preference_matched": [
+        "both ends at DEN",
         "21 days"
       ],
       "preference_missed": [
-        "far from DEN (1544mi/1544mi)",
         "not entirely in December",
         "misses Christmas Day",
         "home on/after New Year's Eve"
       ],
       "airlines": [
-        "Avianca"
+        "Frontier"
       ],
       "total_stops": 1,
-      "max_layover_min": 265,
-      "overnight_layover": false,
+      "max_layover_min": 1096,
+      "overnight_layover": true,
       "all_december": false,
       "tags": [
-        "free-carryon",
         "21d-in-band",
-        "1-stop"
+        "1-stop",
+        "overnight-layover"
       ],
       "outbound_legs": [
         {
-          "from_airport": "MCO",
-          "to_airport": "BOG",
-          "depart": "2026-12-31T14:10",
-          "arrive": "2026-12-31T18:15",
-          "duration_min": 245,
+          "from_airport": "DEN",
+          "to_airport": "MCO",
+          "depart": "2027-01-13T06:25",
+          "arrive": "2027-01-13T12:14",
+          "duration_min": 229,
           "plane": "Airbus A320neo"
         },
         {
-          "from_airport": "BOG",
+          "from_airport": "MCO",
           "to_airport": "GUA",
-          "depart": "2026-12-31T22:40",
-          "arrive": "2027-01-01T00:55",
-          "duration_min": 195,
-          "plane": "Airbus A320"
+          "depart": "2027-01-14T06:30",
+          "arrive": "2027-01-14T08:43",
+          "duration_min": 193,
+          "plane": "Airbus A321neo"
         }
       ],
       "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMzFqBRIDTUNPcgUSA0dVQRoaEgoyMDI3LTAxLTIxagUSA0dVQXIFEgNNQ09CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDREVOcgUSA0dVQRoaEgoyMDI3LTAyLTAzagUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
       "booking_url_inbound": ""
     },
     {
-      "rank": 24,
+      "rank": 17,
+      "kind": "roundtrip",
+      "route": "DEN<->GUA",
+      "origin": "DEN",
+      "return_airport": "DEN",
+      "depart_date": "2027-01-13",
+      "return_date": "2027-02-05",
+      "trip_days": 23,
+      "fare_usd": 403,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 529,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 50,
+      "preference_label": "partial",
+      "preference_matched": [
+        "both ends at DEN",
+        "23 days"
+      ],
+      "preference_missed": [
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 1,
+      "max_layover_min": 1096,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "23d-in-band",
+        "1-stop",
+        "overnight-layover"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "DEN",
+          "to_airport": "MCO",
+          "depart": "2027-01-13T06:25",
+          "arrive": "2027-01-13T12:14",
+          "duration_min": 229,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-14T06:30",
+          "arrive": "2027-01-14T08:43",
+          "duration_min": 193,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "inbound_legs": [],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDREVOcgUSA0dVQRoaEgoyMDI3LTAyLTA1agUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_inbound": ""
+    },
+    {
+      "rank": 18,
+      "kind": "roundtrip",
+      "route": "DEN<->GUA",
+      "origin": "DEN",
+      "return_airport": "DEN",
+      "depart_date": "2027-01-13",
+      "return_date": "2027-02-06",
+      "trip_days": 24,
+      "fare_usd": 403,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 529,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 50,
+      "preference_label": "partial",
+      "preference_matched": [
+        "both ends at DEN",
+        "24 days"
+      ],
+      "preference_missed": [
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 1,
+      "max_layover_min": 1096,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "24d-in-band",
+        "1-stop",
+        "overnight-layover"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "DEN",
+          "to_airport": "MCO",
+          "depart": "2027-01-13T06:25",
+          "arrive": "2027-01-13T12:14",
+          "duration_min": 229,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-14T06:30",
+          "arrive": "2027-01-14T08:43",
+          "duration_min": 193,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "inbound_legs": [],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDREVOcgUSA0dVQRoaEgoyMDI3LTAyLTA2agUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_inbound": ""
+    },
+    {
+      "rank": 19,
+      "kind": "roundtrip",
+      "route": "DEN<->GUA",
+      "origin": "DEN",
+      "return_airport": "DEN",
+      "depart_date": "2027-01-13",
+      "return_date": "2027-02-01",
+      "trip_days": 19,
+      "fare_usd": 403,
+      "estimated_bag_usd": 126,
+      "estimated_all_in_usd": 529,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 35,
+      "preference_label": "partial",
+      "preference_matched": [
+        "both ends at DEN"
+      ],
+      "preference_missed": [
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve",
+        "19 days, outside 21-28"
+      ],
+      "airlines": [
+        "Frontier"
+      ],
+      "total_stops": 1,
+      "max_layover_min": 1096,
+      "overnight_layover": true,
+      "all_december": false,
+      "tags": [
+        "short-19d",
+        "1-stop",
+        "overnight-layover"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "DEN",
+          "to_airport": "MCO",
+          "depart": "2027-01-13T06:25",
+          "arrive": "2027-01-13T12:14",
+          "duration_min": 229,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "GUA",
+          "depart": "2027-01-14T06:30",
+          "arrive": "2027-01-14T08:43",
+          "duration_min": 193,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "inbound_legs": [],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDREVOcgUSA0dVQRoaEgoyMDI3LTAyLTAxagUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_inbound": ""
+    },
+    {
+      "rank": 20,
+      "kind": "two-one-ways",
+      "route": "CMH->GUA / GUA->BOS",
+      "origin": "CMH",
+      "return_airport": "BOS",
+      "depart_date": "2026-12-04",
+      "return_date": "2026-12-23",
+      "trip_days": 19,
+      "fare_usd": 418,
+      "estimated_bag_usd": 113,
+      "estimated_all_in_usd": 531,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18.",
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 35,
+      "preference_label": "partial",
+      "preference_matched": [
+        "entirely in December",
+        "home before New Year's Eve"
+      ],
+      "preference_missed": [
+        "far from DEN (1151mi/1749mi)",
+        "misses Christmas Day",
+        "19 days, outside 21-28"
+      ],
+      "airlines": [
+        "American",
+        "Frontier"
+      ],
+      "total_stops": 3,
+      "max_layover_min": 715,
+      "overnight_layover": true,
+      "all_december": true,
+      "tags": [
+        "all-december",
+        "short-19d",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "CMH",
+          "to_airport": "ORD",
+          "depart": "2026-12-04T20:37",
+          "arrive": "2026-12-04T21:18",
+          "duration_min": 101,
+          "plane": "Embraer 175"
+        },
+        {
+          "from_airport": "ORD",
+          "to_airport": "MIA",
+          "depart": "2026-12-05T06:56",
+          "arrive": "2026-12-05T11:15",
+          "duration_min": 199,
+          "plane": "Airbus A321"
+        },
+        {
+          "from_airport": "MIA",
+          "to_airport": "GUA",
+          "depart": "2026-12-05T13:18",
+          "arrive": "2026-12-05T15:12",
+          "duration_min": 174,
+          "plane": "Boeing 737MAX 8 Passenger"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2026-12-23T14:27",
+          "arrive": "2026-12-23T18:30",
+          "duration_min": 183,
+          "plane": "Airbus A321neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "BOS",
+          "depart": "2026-12-24T06:25",
+          "arrive": "2026-12-24T09:30",
+          "duration_min": 185,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDQ01IcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDR1VBcgUSA0JPU0IBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 21,
+      "kind": "two-one-ways",
+      "route": "CMH->GUA / GUA->BOS",
+      "origin": "CMH",
+      "return_airport": "BOS",
+      "depart_date": "2026-12-04",
+      "return_date": "2026-12-24",
+      "trip_days": 20,
+      "fare_usd": 418,
+      "estimated_bag_usd": 113,
+      "estimated_all_in_usd": 531,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18.",
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 35,
+      "preference_label": "partial",
+      "preference_matched": [
+        "entirely in December",
+        "home before New Year's Eve"
+      ],
+      "preference_missed": [
+        "far from DEN (1151mi/1749mi)",
+        "misses Christmas Day",
+        "20 days, outside 21-28"
+      ],
+      "airlines": [
+        "American",
+        "Frontier"
+      ],
+      "total_stops": 3,
+      "max_layover_min": 715,
+      "overnight_layover": true,
+      "all_december": true,
+      "tags": [
+        "all-december",
+        "short-20d",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "CMH",
+          "to_airport": "ORD",
+          "depart": "2026-12-04T20:37",
+          "arrive": "2026-12-04T21:18",
+          "duration_min": 101,
+          "plane": "Embraer 175"
+        },
+        {
+          "from_airport": "ORD",
+          "to_airport": "MIA",
+          "depart": "2026-12-05T06:56",
+          "arrive": "2026-12-05T11:15",
+          "duration_min": 199,
+          "plane": "Airbus A321"
+        },
+        {
+          "from_airport": "MIA",
+          "to_airport": "GUA",
+          "depart": "2026-12-05T13:18",
+          "arrive": "2026-12-05T15:12",
+          "duration_min": 174,
+          "plane": "Boeing 737MAX 8 Passenger"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "MCO",
+          "depart": "2026-12-24T14:27",
+          "arrive": "2026-12-24T18:30",
+          "duration_min": 183,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "MCO",
+          "to_airport": "BOS",
+          "depart": "2026-12-25T06:25",
+          "arrive": "2026-12-25T09:30",
+          "duration_min": 185,
+          "plane": "Airbus A321neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDQ01IcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjRqBRIDR1VBcgUSA0JPU0IBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 22,
       "kind": "two-one-ways",
       "route": "JAX->GUA / GUA->TPA",
       "origin": "JAX",
@@ -1760,16 +1657,16 @@
         {
           "from_airport": "JAX",
           "to_airport": "IAH",
-          "depart": "2026-12-31T07:03",
-          "arrive": "2026-12-31T08:45",
+          "depart": "2026-12-31T17:26",
+          "arrive": "2026-12-31T19:08",
           "duration_min": 162,
-          "plane": "Boeing 737MAX 9 Passenger"
+          "plane": "Boeing 737MAX 8 Passenger"
         },
         {
           "from_airport": "IAH",
           "to_airport": "GUA",
-          "depart": "2026-12-31T16:43",
-          "arrive": "2026-12-31T19:39",
+          "depart": "2026-12-31T20:04",
+          "arrive": "2026-12-31T23:00",
           "duration_min": 176,
           "plane": "Boeing 737MAX 8 Passenger"
         }
@@ -1796,66 +1693,238 @@
       "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjFqBRIDR1VBcgUSA1RQQUIBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "kind": "roundtrip",
-      "route": "DEN<->GUA",
-      "origin": "DEN",
-      "return_airport": "DEN",
-      "depart_date": "2026-12-31",
-      "return_date": "2027-01-21",
+      "route": "TPA<->GUA",
+      "origin": "TPA",
+      "return_airport": "TPA",
+      "depart_date": "2026-12-29",
+      "return_date": "2027-01-19",
       "trip_days": 21,
-      "fare_usd": 432,
-      "estimated_bag_usd": 126,
-      "estimated_all_in_usd": 558,
+      "fare_usd": 442,
+      "estimated_bag_usd": 90,
+      "estimated_all_in_usd": 532,
       "bag_estimate_confidence": "stale",
-      "free_carryon_included": false,
+      "free_carryon_included": true,
       "baggage_notes": [
-        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+        "Delta: First checked bag US-Central America $45, second $55; can vary by specific route. Delta permits a full carry-on plus personal item on Basic Economy. Re-verify the carry-on rule at booking, it is the least well sourced field here."
       ],
-      "preference_score": 50,
-      "preference_label": "partial",
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
       "preference_matched": [
-        "both ends at DEN",
         "21 days"
       ],
       "preference_missed": [
+        "far from DEN (1505mi/1505mi)",
         "not entirely in December",
         "misses Christmas Day",
         "home on/after New Year's Eve"
       ],
       "airlines": [
-        "Frontier"
+        "Delta"
       ],
       "total_stops": 1,
-      "max_layover_min": 619,
+      "max_layover_min": 120,
+      "overnight_layover": false,
+      "all_december": false,
+      "tags": [
+        "free-carryon",
+        "21d-in-band",
+        "1-stop"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "TPA",
+          "to_airport": "ATL",
+          "depart": "2026-12-29T06:20",
+          "arrive": "2026-12-29T08:00",
+          "duration_min": 100,
+          "plane": "Boeing 757"
+        },
+        {
+          "from_airport": "ATL",
+          "to_airport": "GUA",
+          "depart": "2026-12-29T10:00",
+          "arrive": "2026-12-29T12:41",
+          "duration_min": 221,
+          "plane": "Boeing 757"
+        }
+      ],
+      "inbound_legs": [],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjlqBRIDVFBBcgUSA0dVQRoaEgoyMDI3LTAxLTE5agUSA0dVQXIFEgNUUEFCAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_inbound": ""
+    },
+    {
+      "rank": 24,
+      "kind": "two-one-ways",
+      "route": "FLL->GUA / GUA->TPA",
+      "origin": "FLL",
+      "return_airport": "TPA",
+      "depart_date": "2026-12-31",
+      "return_date": "2027-01-21",
+      "trip_days": 21,
+      "fare_usd": 426,
+      "estimated_bag_usd": 108,
+      "estimated_all_in_usd": 534,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking.",
+        "Delta: First checked bag US-Central America $45, second $55; can vary by specific route. Delta permits a full carry-on plus personal item on Basic Economy. Re-verify the carry-on rule at booking, it is the least well sourced field here."
+      ],
+      "preference_score": 15,
+      "preference_label": "cheapest-only",
+      "preference_matched": [
+        "21 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1702mi/1505mi)",
+        "not entirely in December",
+        "misses Christmas Day",
+        "home on/after New Year's Eve"
+      ],
+      "airlines": [
+        "Frontier",
+        "Delta"
+      ],
+      "total_stops": 2,
+      "max_layover_min": 910,
       "overnight_layover": true,
       "all_december": false,
       "tags": [
         "21d-in-band",
-        "1-stop",
-        "overnight-layover"
+        "overnight-layover",
+        "open-jaw"
       ],
       "outbound_legs": [
         {
-          "from_airport": "DEN",
+          "from_airport": "FLL",
+          "to_airport": "IAH",
+          "depart": "2026-12-31T13:36",
+          "arrive": "2026-12-31T15:42",
+          "duration_min": 186,
+          "plane": "Airbus A321"
+        },
+        {
+          "from_airport": "IAH",
+          "to_airport": "GUA",
+          "depart": "2027-01-01T06:52",
+          "arrive": "2027-01-01T09:46",
+          "duration_min": 174,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "ATL",
+          "depart": "2027-01-21T15:20",
+          "arrive": "2027-01-21T19:50",
+          "duration_min": 210,
+          "plane": "Boeing 757"
+        },
+        {
+          "from_airport": "ATL",
+          "to_airport": "TPA",
+          "depart": "2027-01-22T07:45",
+          "arrive": "2027-01-22T09:15",
+          "duration_min": 90,
+          "plane": "Airbus A321"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMzFqBRIDRkxMcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjFqBRIDR1VBcgUSA1RQQUIBAUgBmAEC&hl=en-US&curr=USD"
+    },
+    {
+      "rank": 25,
+      "kind": "two-one-ways",
+      "route": "CMH->GUA / GUA->TPA",
+      "origin": "CMH",
+      "return_airport": "TPA",
+      "depart_date": "2026-12-04",
+      "return_date": "2026-12-30",
+      "trip_days": 26,
+      "fare_usd": 429,
+      "estimated_bag_usd": 113,
+      "estimated_all_in_usd": 542,
+      "bag_estimate_confidence": "stale",
+      "free_carryon_included": false,
+      "baggage_notes": [
+        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18.",
+        "Frontier: WATCH THIS ONE. Checked bag ~$53-63 if added during booking, and it RISES at check-in, at the counter, and at the gate. Carry-on is NOT free: $53-117 depending on route/date/when purchased. Only the personal item (14x18x8in) is free. A cheap Frontier fare can lose to a pricier legacy fare once a checked bag is added. Fees are route- and date-specific: use Frontier's own bag price checker for the exact itinerary before booking."
+      ],
+      "preference_score": 65,
+      "preference_label": "close",
+      "preference_matched": [
+        "entirely in December",
+        "includes Christmas Day",
+        "home before New Year's Eve",
+        "26 days"
+      ],
+      "preference_missed": [
+        "far from DEN (1151mi/1505mi)"
+      ],
+      "airlines": [
+        "American",
+        "Frontier"
+      ],
+      "total_stops": 3,
+      "max_layover_min": 578,
+      "overnight_layover": true,
+      "all_december": true,
+      "tags": [
+        "pref-close",
+        "all-december",
+        "26d-in-band",
+        "overnight-layover",
+        "open-jaw"
+      ],
+      "outbound_legs": [
+        {
+          "from_airport": "CMH",
+          "to_airport": "ORD",
+          "depart": "2026-12-04T20:37",
+          "arrive": "2026-12-04T21:18",
+          "duration_min": 101,
+          "plane": "Embraer 175"
+        },
+        {
+          "from_airport": "ORD",
           "to_airport": "MIA",
-          "depart": "2026-12-31T23:52",
-          "arrive": "2027-01-01T05:46",
-          "duration_min": 234,
-          "plane": "Airbus A321neo"
+          "depart": "2026-12-05T06:56",
+          "arrive": "2026-12-05T11:15",
+          "duration_min": 199,
+          "plane": "Airbus A321"
         },
         {
           "from_airport": "MIA",
           "to_airport": "GUA",
-          "depart": "2027-01-01T16:05",
-          "arrive": "2027-01-01T18:04",
-          "duration_min": 179,
-          "plane": "Airbus A321neo"
+          "depart": "2026-12-05T13:18",
+          "arrive": "2026-12-05T15:12",
+          "duration_min": 174,
+          "plane": "Boeing 737MAX 8 Passenger"
         }
       ],
-      "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMzFqBRIDREVOcgUSA0dVQRoaEgoyMDI3LTAxLTIxagUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
-      "booking_url_inbound": ""
+      "inbound_legs": [
+        {
+          "from_airport": "GUA",
+          "to_airport": "DFW",
+          "depart": "2026-12-30T10:53",
+          "arrive": "2026-12-30T14:40",
+          "duration_min": 227,
+          "plane": "Airbus A320neo"
+        },
+        {
+          "from_airport": "DFW",
+          "to_airport": "TPA",
+          "depart": "2026-12-30T17:13",
+          "arrive": "2026-12-30T20:47",
+          "duration_min": 154,
+          "plane": "Airbus A320neo"
+        }
+      ],
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDQ01IcgUSA0dVQUIBAUgBmAEC&hl=en-US&curr=USD",
+      "booking_url_inbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMzBqBRIDR1VBcgUSA1RQQUIBAUgBmAEC&hl=en-US&curr=USD"
     },
     {
       "rank": 26,
@@ -1863,16 +1932,16 @@
       "route": "DEN<->GUA",
       "origin": "DEN",
       "return_airport": "DEN",
-      "depart_date": "2026-12-04",
-      "return_date": "2026-12-25",
+      "depart_date": "2026-12-05",
+      "return_date": "2026-12-26",
       "trip_days": 21,
-      "fare_usd": 560,
-      "estimated_bag_usd": 100,
-      "estimated_all_in_usd": 660,
+      "fare_usd": 672,
+      "estimated_bag_usd": 90,
+      "estimated_all_in_usd": 762,
       "bag_estimate_confidence": "stale",
-      "free_carryon_included": true,
+      "free_carryon_included": false,
       "baggage_notes": [
-        "American Airlines: First checked bag to Central America (except Panama) is $45 online / $50 airport; Basic Economy adds $5, so $50 online. Per person, EACH WAY. Carry-on plus personal item are free on ALL fare types including Basic Economy. Fees updated for tickets issued on/after 2026-05-18."
+        "United: First checked bag $45 online for US-Central America ($70 range at airport / on some Basic fares). IMPORTANT: Guatemala counts as SHORT-HAUL international, where United Basic Economy allows a PERSONAL ITEM ONLY - no full-size carry-on. The free-carry-on rule people cite applies to transatlantic/transpacific/South America, not Central America. carryon_usd is 0 because it cannot be bought on Basic; you must buy up to a Standard Economy fare."
       ],
       "preference_score": 100,
       "preference_label": "ideal",
@@ -1885,15 +1954,14 @@
       ],
       "preference_missed": [],
       "airlines": [
-        "American"
+        "United"
       ],
       "total_stops": 1,
-      "max_layover_min": 392,
+      "max_layover_min": 95,
       "overnight_layover": false,
       "all_december": true,
       "tags": [
         "pref-ideal",
-        "free-carryon",
         "all-december",
         "21d-in-band",
         "1-stop"
@@ -1901,23 +1969,23 @@
       "outbound_legs": [
         {
           "from_airport": "DEN",
-          "to_airport": "MIA",
-          "depart": "2026-12-04T06:00",
-          "arrive": "2026-12-04T12:00",
-          "duration_min": 240,
-          "plane": "Boeing 737MAX 8 Passenger"
+          "to_airport": "IAH",
+          "depart": "2026-12-05T11:35",
+          "arrive": "2026-12-05T15:08",
+          "duration_min": 153,
+          "plane": "Airbus A321neo"
         },
         {
-          "from_airport": "MIA",
+          "from_airport": "IAH",
           "to_airport": "GUA",
-          "depart": "2026-12-04T18:32",
-          "arrive": "2026-12-04T20:27",
-          "duration_min": 175,
-          "plane": "Boeing 737"
+          "depart": "2026-12-05T16:43",
+          "arrive": "2026-12-05T19:39",
+          "duration_min": 176,
+          "plane": "Boeing 737MAX 8 Passenger"
         }
       ],
       "inbound_legs": [],
-      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDRqBRIDREVOcgUSA0dVQRoaEgoyMDI2LTEyLTI1agUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
+      "booking_url_outbound": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMDVqBRIDREVOcgUSA0dVQRoaEgoyMDI2LTEyLTI2agUSA0dVQXIFEgNERU5CAQFIAZgBAQ==&hl=en-US&curr=USD",
       "booking_url_inbound": ""
     }
   ]
