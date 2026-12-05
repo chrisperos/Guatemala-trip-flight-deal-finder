@@ -1,22 +1,22 @@
 {
   "ABQ->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ABQ->GUA:roundtrip": {
-    "empty": 295,
-    "last_empty": "2026-12-04",
+    "empty": 296,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "ALB->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ALB->GUA:roundtrip": {
-    "empty": 313,
-    "last_empty": "2026-12-04",
+    "empty": 316,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "ATL->GUA": {
@@ -27,13 +27,13 @@
   "ATL->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-11-29",
-    "last_ok": "2026-12-04",
-    "ok": 116
+    "last_ok": "2026-12-05",
+    "ok": 117
   },
   "ATL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "AUS->GUA": {
     "empty": 0,
@@ -42,28 +42,28 @@
   },
   "AUS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "AUS->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "BDL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BDL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BHM->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BHM->GUA:roundtrip": {
     "empty": 342,
@@ -72,55 +72,55 @@
   },
   "BNA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BNA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BOI->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BOI->GUA:roundtrip": {
-    "empty": 324,
-    "last_empty": "2026-12-04",
+    "empty": 326,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "BOS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BOS->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BUF->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BUF->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-12-02",
-    "last_ok": "2026-12-04",
-    "ok": 78
+    "last_ok": "2026-12-05",
+    "ok": 79
   },
   "BUR->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "BUR->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "BWI->GUA": {
     "empty": 0,
@@ -129,64 +129,64 @@
   },
   "BWI->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "BWI->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "CHS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CHS->GUA:roundtrip": {
-    "empty": 329,
-    "last_empty": "2026-12-04",
+    "empty": 332,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "CLE->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CLE->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CLT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CLT->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CMH->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CMH->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "CVG->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "CVG->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "DAL->GUA": {
     "empty": 0,
@@ -195,19 +195,19 @@
   },
   "DAL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "DAL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "DAY->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "DAY->GUA:roundtrip": {
     "empty": 293,
@@ -216,13 +216,13 @@
   },
   "DCA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "DCA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "DEN->GUA": {
     "empty": 71,
@@ -232,13 +232,13 @@
   "DEN->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-12-03",
-    "last_ok": "2026-12-04",
-    "ok": 8
+    "last_ok": "2026-12-05",
+    "ok": 9
   },
   "DEN->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "DFW->GUA": {
     "empty": 0,
@@ -247,42 +247,42 @@
   },
   "DFW->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "DFW->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "DSM->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "DSM->GUA:roundtrip": {
-    "empty": 308,
-    "last_empty": "2026-12-04",
+    "empty": 310,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "DTW->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "DTW->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ELP->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ELP->GUA:roundtrip": {
-    "empty": 326,
-    "last_empty": "2026-12-04",
+    "empty": 329,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "EWR->GUA": {
@@ -292,22 +292,22 @@
   },
   "EWR->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "EWR->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "FAT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "FAT->GUA:roundtrip": {
-    "empty": 334,
-    "last_empty": "2026-12-04",
+    "empty": 338,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "FLL->GUA": {
@@ -317,54 +317,54 @@
   },
   "FLL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "FLL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "GRR->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GRR->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GSO->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GSO->GUA:roundtrip": {
-    "empty": 323,
-    "last_empty": "2026-12-03",
+    "empty": 324,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "GSP->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GSP->GUA:roundtrip": {
-    "empty": 325,
-    "last_empty": "2026-12-04",
+    "empty": 328,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "GUA->ABQ:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->ALB:oneway": {
     "empty": 0,
     "last_empty": "2026-08-29",
-    "last_ok": "2026-12-04",
-    "ok": 93
+    "last_ok": "2026-12-05",
+    "ok": 94
   },
   "GUA->ATL": {
     "empty": 0,
@@ -373,8 +373,8 @@
   },
   "GUA->ATL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->AUS": {
     "empty": 0,
@@ -383,44 +383,44 @@
   },
   "GUA->AUS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->BDL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BHM:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BNA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BOI:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BOS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BUF:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->BUR:oneway": {
     "empty": 0,
     "last_empty": "2026-10-02",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "GUA->BWI": {
     "empty": 0,
@@ -429,33 +429,33 @@
   },
   "GUA->BWI:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->CHS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->CLE:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->CLT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->CMH:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->CVG:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->DAL": {
     "empty": 0,
@@ -464,19 +464,19 @@
   },
   "GUA->DAL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->DAY:oneway": {
     "empty": 0,
     "last_empty": "2026-11-27",
-    "last_ok": "2026-12-04",
-    "ok": 85
+    "last_ok": "2026-12-05",
+    "ok": 86
   },
   "GUA->DCA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->DEN": {
     "empty": 0,
@@ -485,8 +485,8 @@
   },
   "GUA->DEN:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->DFW": {
     "empty": 0,
@@ -495,24 +495,24 @@
   },
   "GUA->DFW:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->DSM:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->DTW:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->ELP:oneway": {
     "empty": 0,
     "last_empty": "2026-08-30",
-    "last_ok": "2026-12-04",
-    "ok": 92
+    "last_ok": "2026-12-05",
+    "ok": 93
   },
   "GUA->EWR": {
     "empty": 0,
@@ -521,13 +521,13 @@
   },
   "GUA->EWR:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->FAT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->FLL": {
     "empty": 0,
@@ -536,23 +536,23 @@
   },
   "GUA->FLL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->GRR:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->GSO:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->GSP:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->HOU": {
     "empty": 0,
@@ -561,13 +561,13 @@
   },
   "GUA->HOU:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->HSV:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->IAD": {
     "empty": 0,
@@ -576,8 +576,8 @@
   },
   "GUA->IAD:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->IAH": {
     "empty": 0,
@@ -586,18 +586,18 @@
   },
   "GUA->IAH:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->IND:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->JAX:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->JFK": {
     "empty": 0,
@@ -606,8 +606,8 @@
   },
   "GUA->JFK:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->LAS": {
     "empty": 0,
@@ -616,8 +616,8 @@
   },
   "GUA->LAS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->LAX": {
     "empty": 0,
@@ -626,34 +626,34 @@
   },
   "GUA->LAX:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->LEX:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->LGA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->LGB:oneway": {
     "empty": 0,
     "last_empty": "2026-10-01",
-    "last_ok": "2026-12-04",
-    "ok": 60
+    "last_ok": "2026-12-05",
+    "ok": 61
   },
   "GUA->LIT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->MCI:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->MCO": {
     "empty": 0,
@@ -663,8 +663,8 @@
   "GUA->MCO:oneway": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 116
+    "last_ok": "2026-12-05",
+    "ok": 117
   },
   "GUA->MDW": {
     "empty": 0,
@@ -673,19 +673,19 @@
   },
   "GUA->MDW:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->MEM:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->MHT:oneway": {
     "empty": 0,
     "last_empty": "2026-11-04",
-    "last_ok": "2026-12-04",
-    "ok": 26
+    "last_ok": "2026-12-05",
+    "ok": 27
   },
   "GUA->MIA": {
     "empty": 0,
@@ -694,18 +694,18 @@
   },
   "GUA->MIA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->MKE:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->MSP:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->MSY": {
     "empty": 0,
@@ -714,13 +714,13 @@
   },
   "GUA->MSY:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->MYR:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->OAK": {
     "empty": 0,
@@ -729,18 +729,18 @@
   },
   "GUA->OAK:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->OKC:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->OMA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->ONT": {
     "empty": 0,
@@ -749,8 +749,8 @@
   },
   "GUA->ONT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->ORD": {
     "empty": 0,
@@ -759,13 +759,13 @@
   },
   "GUA->ORD:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->ORF:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->PBI": {
     "empty": 0,
@@ -773,15 +773,15 @@
     "ok": 5
   },
   "GUA->PBI:oneway": {
-    "empty": 7920,
-    "last_empty": "2026-12-04",
+    "empty": 7992,
+    "last_empty": "2026-12-05",
     "last_ok": "2026-08-11",
     "ok": 7
   },
   "GUA->PDX:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->PHL": {
     "empty": 0,
@@ -790,8 +790,8 @@
   },
   "GUA->PHL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->PHX": {
     "empty": 0,
@@ -800,44 +800,44 @@
   },
   "GUA->PHX:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->PIT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->PNS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->PVD:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->RDU:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->RIC:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->RNO:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->ROC:oneway": {
     "empty": 0,
     "last_empty": "2026-11-29",
-    "last_ok": "2026-12-04",
-    "ok": 85
+    "last_ok": "2026-12-05",
+    "ok": 86
   },
   "GUA->RSW": {
     "empty": 82,
@@ -847,8 +847,8 @@
   "GUA->RSW:oneway": {
     "empty": 0,
     "last_empty": "2026-08-18",
-    "last_ok": "2026-12-04",
-    "ok": 103
+    "last_ok": "2026-12-05",
+    "ok": 104
   },
   "GUA->SAN": {
     "empty": 0,
@@ -857,8 +857,8 @@
   },
   "GUA->SAN:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->SAT": {
     "empty": 0,
@@ -867,23 +867,23 @@
   },
   "GUA->SAT:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->SAV:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SDF:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SEA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SFO": {
     "empty": 0,
@@ -892,8 +892,8 @@
   },
   "GUA->SFO:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->SJC": {
     "empty": 0,
@@ -902,39 +902,39 @@
   },
   "GUA->SJC:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->SLC:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SMF:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SNA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SRQ:oneway": {
     "empty": 0,
     "last_empty": "2026-09-26",
-    "last_ok": "2026-12-04",
-    "ok": 63
+    "last_ok": "2026-12-05",
+    "ok": 64
   },
   "GUA->STL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->SYR:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->TPA": {
     "empty": 0,
@@ -943,29 +943,29 @@
   },
   "GUA->TPA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "GUA->TUL:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->TUS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->TYS:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "GUA->VPS:oneway": {
     "empty": 0,
     "last_empty": "2026-10-10",
-    "last_ok": "2026-12-04",
-    "ok": 50
+    "last_ok": "2026-12-05",
+    "ok": 51
   },
   "HOU->GUA": {
     "empty": 0,
@@ -974,22 +974,22 @@
   },
   "HOU->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "HOU->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "HSV->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "HSV->GUA:roundtrip": {
-    "empty": 345,
-    "last_empty": "2026-12-04",
+    "empty": 348,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "IAD->GUA": {
@@ -999,14 +999,14 @@
   },
   "IAD->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "IAD->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-16",
-    "last_ok": "2026-12-04",
-    "ok": 113
+    "last_ok": "2026-12-05",
+    "ok": 114
   },
   "IAH->GUA": {
     "empty": 0,
@@ -1015,33 +1015,33 @@
   },
   "IAH->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "IAH->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "IND->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "IND->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "JAX->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "JAX->GUA:roundtrip": {
-    "empty": 335,
-    "last_empty": "2026-12-04",
+    "empty": 339,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "JFK->GUA": {
@@ -1051,13 +1051,13 @@
   },
   "JFK->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "JFK->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "LAS->GUA": {
     "empty": 0,
@@ -1066,14 +1066,14 @@
   },
   "LAS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "LAS->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-16",
-    "last_ok": "2026-12-04",
-    "ok": 114
+    "last_ok": "2026-12-05",
+    "ok": 115
   },
   "LAX->GUA": {
     "empty": 0,
@@ -1082,64 +1082,64 @@
   },
   "LAX->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "LAX->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "LEX->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "LEX->GUA:roundtrip": {
-    "empty": 319,
-    "last_empty": "2026-12-04",
+    "empty": 322,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "LGA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "LGA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "LGB->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-09-24",
-    "last_ok": "2026-12-04",
-    "ok": 67
+    "last_ok": "2026-12-05",
+    "ok": 68
   },
   "LGB->GUA:roundtrip": {
-    "empty": 332,
-    "last_empty": "2026-12-04",
+    "empty": 338,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "LIT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "LIT->GUA:roundtrip": {
-    "empty": 348,
-    "last_empty": "2026-12-04",
+    "empty": 350,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "MCI->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MCI->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MCO->GUA": {
     "empty": 0,
@@ -1148,13 +1148,13 @@
   },
   "MCO->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "MCO->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "MDW->GUA": {
     "empty": 0,
@@ -1163,34 +1163,34 @@
   },
   "MDW->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "MDW->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-16",
-    "last_ok": "2026-12-04",
-    "ok": 114
+    "last_ok": "2026-12-05",
+    "ok": 115
   },
   "MEM->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MEM->GUA:roundtrip": {
-    "empty": 317,
-    "last_empty": "2026-12-04",
+    "empty": 321,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "MHT->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-10-24",
-    "last_ok": "2026-12-04",
-    "ok": 37
+    "last_ok": "2026-12-05",
+    "ok": 38
   },
   "MHT->GUA:roundtrip": {
-    "empty": 342,
-    "last_empty": "2026-12-04",
+    "empty": 344,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "MIA->GUA": {
@@ -1200,34 +1200,34 @@
   },
   "MIA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "MIA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "MKE->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MKE->GUA:roundtrip": {
-    "empty": 2948,
-    "last_empty": "2026-12-04",
+    "empty": 3015,
+    "last_empty": "2026-12-05",
     "last_ok": "2026-10-17",
     "ok": 1
   },
   "MSP->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MSP->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MSY->GUA": {
     "empty": 0,
@@ -1237,23 +1237,23 @@
   "MSY->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-08-16",
-    "last_ok": "2026-12-04",
-    "ok": 116
+    "last_ok": "2026-12-05",
+    "ok": 117
   },
   "MSY->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-16",
-    "last_ok": "2026-12-04",
-    "ok": 114
+    "last_ok": "2026-12-05",
+    "ok": 115
   },
   "MYR->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "MYR->GUA:roundtrip": {
-    "empty": 294,
-    "last_empty": "2026-12-04",
+    "empty": 296,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "OAK->GUA": {
@@ -1263,34 +1263,34 @@
   },
   "OAK->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "OAK->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "OKC->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "OKC->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "OMA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "OMA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ONT->GUA": {
     "empty": 0,
@@ -1299,13 +1299,13 @@
   },
   "ONT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "ONT->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "ORD->GUA": {
     "empty": 0,
@@ -1314,23 +1314,23 @@
   },
   "ORD->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "ORD->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "ORF->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ORF->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PBI->GUA": {
     "empty": 74,
@@ -1338,24 +1338,24 @@
     "ok": 0
   },
   "PBI->GUA:oneway": {
-    "empty": 385,
-    "last_empty": "2026-12-04",
+    "empty": 386,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "PBI->GUA:roundtrip": {
-    "empty": 393,
-    "last_empty": "2026-12-04",
+    "empty": 396,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "PDX->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PDX->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PHL->GUA": {
     "empty": 0,
@@ -1364,13 +1364,13 @@
   },
   "PHL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "PHL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "PHX->GUA": {
     "empty": 0,
@@ -1379,84 +1379,84 @@
   },
   "PHX->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "PHX->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "PIT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PIT->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PNS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PNS->GUA:roundtrip": {
-    "empty": 804,
-    "last_empty": "2026-12-04",
+    "empty": 871,
+    "last_empty": "2026-12-05",
     "last_ok": "2026-11-18",
     "ok": 29
   },
   "PVD->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "PVD->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "RDU->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-11-29",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "RDU->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "RIC->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "RIC->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "RNO->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "RNO->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ROC->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "ROC->GUA:roundtrip": {
-    "empty": 297,
-    "last_empty": "2026-12-04",
+    "empty": 300,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "RSW->GUA": {
@@ -1467,12 +1467,12 @@
   },
   "RSW->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "RSW->GUA:roundtrip": {
-    "empty": 380,
-    "last_empty": "2026-12-04",
+    "empty": 383,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "SAN->GUA": {
@@ -1482,13 +1482,13 @@
   },
   "SAN->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "SAN->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "SAT->GUA": {
     "empty": 0,
@@ -1497,43 +1497,43 @@
   },
   "SAT->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "SAT->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "SAV->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SAV->GUA:roundtrip": {
-    "empty": 307,
-    "last_empty": "2026-12-04",
+    "empty": 308,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "SDF->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SDF->GUA:roundtrip": {
-    "empty": 333,
-    "last_empty": "2026-12-04",
+    "empty": 335,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "SEA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SEA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SFO->GUA": {
     "empty": 0,
@@ -1542,13 +1542,13 @@
   },
   "SFO->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "SFO->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "SJC->GUA": {
     "empty": 0,
@@ -1557,76 +1557,76 @@
   },
   "SJC->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "SJC->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "SLC->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SLC->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SMF->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SMF->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-08-08",
-    "last_ok": "2026-12-04",
-    "ok": 94
+    "last_ok": "2026-12-05",
+    "ok": 95
   },
   "SNA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SNA->GUA:roundtrip": {
-    "empty": 363,
-    "last_empty": "2026-12-04",
+    "empty": 366,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "SRQ->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-09-19",
-    "last_ok": "2026-12-04",
-    "ok": 72
+    "last_ok": "2026-12-05",
+    "ok": 73
   },
   "SRQ->GUA:roundtrip": {
-    "empty": 313,
-    "last_empty": "2026-12-04",
+    "empty": 314,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "STL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "STL->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SYR->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "SYR->GUA:roundtrip": {
     "empty": 0,
     "last_empty": "2026-11-29",
-    "last_ok": "2026-12-04",
-    "ok": 23
+    "last_ok": "2026-12-05",
+    "ok": 24
   },
   "TPA->GUA": {
     "empty": 0,
@@ -1635,53 +1635,53 @@
   },
   "TPA->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 117
+    "last_ok": "2026-12-05",
+    "ok": 118
   },
   "TPA->GUA:roundtrip": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 115
+    "last_ok": "2026-12-05",
+    "ok": 116
   },
   "TUL->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "TUL->GUA:roundtrip": {
-    "empty": 363,
-    "last_empty": "2026-12-04",
+    "empty": 366,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "TUS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "TUS->GUA:roundtrip": {
-    "empty": 329,
-    "last_empty": "2026-12-04",
+    "empty": 331,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "TYS->GUA:oneway": {
     "empty": 0,
-    "last_ok": "2026-12-04",
-    "ok": 95
+    "last_ok": "2026-12-05",
+    "ok": 96
   },
   "TYS->GUA:roundtrip": {
-    "empty": 305,
-    "last_empty": "2026-12-02",
+    "empty": 309,
+    "last_empty": "2026-12-05",
     "ok": 0
   },
   "VPS->GUA:oneway": {
     "empty": 0,
     "last_empty": "2026-09-22",
-    "last_ok": "2026-12-04",
-    "ok": 69
+    "last_ok": "2026-12-05",
+    "ok": 70
   },
   "VPS->GUA:roundtrip": {
-    "empty": 310,
-    "last_empty": "2026-12-04",
+    "empty": 313,
+    "last_empty": "2026-12-05",
     "ok": 0
   }
 }
