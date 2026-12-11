@@ -1,34 +1,34 @@
 # Guatemala flight scan
 
-28,314 trip combinations across 90 US airports, 2026-12-10T06:47:06+00:00 UTC.
+33,021 trip combinations across 90 US airports, 2026-12-11T08:34:38+00:00 UTC.
 
 All-in = Google Flights fare + ESTIMATED checked bag. Rows marked `guess` use a pessimistic placeholder and need verifying.
 
 | # | All-in | Match | Fare | Bag | Route | Dates | Days | Airlines | Stops | Bag est |
 |--:|-------:|------:|-----:|----:|-------|-------|-----:|----------|------:|---------|
-| 1 | **$447** | 34 cheapest-only | $321 | $126 | IAH<->GUA | 2027-01-06 -> 2027-01-27 | 21 | Frontier | 1 | stale |
-| 2 | **$452** | 10 cheapest-only | $326 | $126 | DFW->GUA / GUA->BOS | 2027-01-09 -> 2027-01-29 | 20 | Frontier | 2 | stale |
-| 3 | **$453** | 34 cheapest-only | $327 | $126 | IAH<->GUA | 2027-01-06 -> 2027-02-01 | 26 | Frontier | 1 | stale |
-| 4 | **$453** | 25 cheapest-only | $327 | $126 | DFW->GUA / GUA->BOS | 2027-01-06 -> 2027-01-29 | 23 | Frontier | 2 | stale |
-| 5 | **$459** | 0 cheapest-only | $351 | $108 | MSY->GUA / GUA->MSY | 2027-01-13 -> 2027-02-02 | 20 | Frontier, United | 2 | stale |
-| 6 | **$461** | 25 cheapest-only | $335 | $126 | MSY->GUA / GUA->IAH | 2027-01-13 -> 2027-02-05 | 23 | Frontier | 2 | stale |
-| 7 | **$462** | 0 cheapest-only | $336 | $126 | MSY->GUA / GUA->MSY | 2027-01-13 -> 2027-02-01 | 19 | Frontier | 2 | stale |
-| 8 | **$463** | 15 cheapest-only | $337 | $126 | DTW->GUA / GUA->BOS | 2027-01-06 -> 2027-01-29 | 23 | Frontier | 2 | stale |
-| 9 | **$469** | 15 cheapest-only | $356 | $113 | MSY->GUA / GUA->BUF | 2027-01-13 -> 2027-02-03 | 21 | Frontier, American | 2 | stale |
-| 10 | **$469** | 25 cheapest-only | $361 | $108 | DFW->GUA / GUA->MSY | 2027-01-09 -> 2027-02-02 | 24 | Frontier, United | 2 | stale |
-| 11 | **$471** | 15 cheapest-only | $411 | $60 | BOS<->GUA | 2027-01-12 -> 2027-02-02 | 21 | COPA | 1 | stale |
-| 12 | **$471** | 15 cheapest-only | $411 | $60 | BOS<->GUA | 2027-01-12 -> 2027-02-04 | 23 | COPA | 1 | stale |
-| 13 | **$478** | 15 cheapest-only | $370 | $108 | MCO->GUA / GUA->MSY | 2027-01-11 -> 2027-02-02 | 22 | Frontier, United | 2 | stale |
-| 14 | **$479** | 25 cheapest-only | $366 | $113 | DFW->GUA / GUA->BUF | 2027-01-09 -> 2027-02-03 | 25 | Frontier, American | 2 | stale |
-| 15 | **$483** | 0 cheapest-only | $393 | $90 | BOS->GUA / GUA->MSY | 2026-12-30 -> 2027-01-19 | 20 | United | 2 | stale |
-| 16 | **$484** | 15 cheapest-only | $389 | $95 | BOS->GUA / GUA->MSY | 2026-12-30 -> 2027-01-20 | 21 | United, American | 2 | stale |
+| 1 | **$450** | 34 cheapest-only | $324 | $126 | IAH<->GUA | 2027-01-06 -> 2027-01-27 | 21 | Frontier | 1 | stale |
+| 2 | **$450** | 34 cheapest-only | $324 | $126 | IAH<->GUA | 2027-01-13 -> 2027-02-05 | 23 | Frontier | 1 | stale |
+| 3 | **$453** | 19 cheapest-only | $327 | $126 | IAH<->GUA | 2027-01-13 -> 2027-02-01 | 19 | Frontier | 1 | stale |
+| 4 | **$455** | 19 cheapest-only | $329 | $126 | DFW<->GUA | 2027-01-13 -> 2027-02-01 | 19 | Frontier | 1 | stale |
+| 5 | **$455** | 34 cheapest-only | $329 | $126 | IAH<->GUA | 2027-01-13 -> 2027-02-04 | 22 | Frontier | 1 | stale |
+| 6 | **$455** | 34 cheapest-only | $329 | $126 | IAH<->GUA | 2027-01-13 -> 2027-02-07 | 25 | Frontier | 1 | stale |
+| 7 | **$456** | 15 cheapest-only | $330 | $126 | LGA->GUA / GUA->ATL | 2027-01-13 -> 2027-02-05 | 23 | Frontier | 2 | stale |
+| 8 | **$464** | 15 cheapest-only | $356 | $108 | BOS->GUA / GUA->BOS | 2026-12-31 -> 2027-01-22 | 22 | United, Frontier | 2 | stale |
+| 9 | **$473** | 15 cheapest-only | $383 | $90 | RDU<->GUA | 2027-01-02 -> 2027-01-23 | 21 | United | 1 | stale |
+| 10 | **$473** | 0 cheapest-only | $383 | $90 | RDU<->GUA | 2027-01-02 -> 2027-01-21 | 19 | United | 1 | stale |
+| 11 | **$473** | 15 cheapest-only | $383 | $90 | RDU<->GUA | 2027-01-02 -> 2027-01-26 | 24 | United | 1 | stale |
+| 12 | **$479** | 0 cheapest-only | $366 | $113 | LGA->GUA / GUA->PVD | 2027-01-13 -> 2027-02-02 | 20 | Frontier, American | 3 | stale |
+| 13 | **$480** | 50 partial | $354 | $126 | DEN<->GUA | 2027-01-06 -> 2027-01-29 | 23 | Frontier | 1 | stale |
+| 14 | **$480** | 50 partial | $354 | $126 | DEN<->GUA | 2027-01-06 -> 2027-01-31 | 25 | Frontier | 1 | stale |
+| 15 | **$480** | 35 partial | $354 | $126 | DEN<->GUA | 2027-01-06 -> 2027-01-25 | 19 | Frontier | 1 | stale |
+| 16 | **$482** | 0 cheapest-only | $387 | $95 | BOS->GUA / GUA->MSY | 2026-12-31 -> 2027-01-20 | 20 | United, American | 2 | stale |
 | 17 | **$488** | 15 cheapest-only | $388 | $100 | TPA<->GUA | 2027-01-12 -> 2027-02-02 | 21 | American | 2 | stale |
-| 18 | **$496** | 25 cheapest-only | $388 | $108 | DFW->GUA / GUA->TPA | 2027-01-06 -> 2027-01-27 | 21 | Frontier, Delta | 2 | stale |
-| 19 | **$496** | 42 partial | $370 | $126 | DFW->GUA / GUA->DEN | 2027-01-09 -> 2027-01-31 | 22 | Frontier | 2 | stale |
-| 20 | **$497** | 42 partial | $371 | $126 | DFW->GUA / GUA->DEN | 2027-01-06 -> 2027-01-31 | 25 | Frontier | 2 | stale |
-| 21 | **$505** | 18 cheapest-only | $379 | $126 | MCO->GUA / GUA->DEN | 2027-01-11 -> 2027-01-31 | 20 | Frontier | 2 | stale |
-| 22 | **$509** | 15 cheapest-only | $419 | $90 | BOS->GUA / GUA->TPA | 2026-12-30 -> 2027-01-27 | 28 | United, Delta | 2 | stale |
-| 23 | **$516** | 0 cheapest-only | $421 | $95 | RDU->GUA / GUA->MSY | 2027-01-01 -> 2027-01-20 | 19 | Delta, American | 2 | stale |
-| 24 | **$518** | 50 partial | $418 | $100 | MCO<->GUA | 2026-12-10 -> 2026-12-31 | 21 | American | 2 | stale |
-| 25 | **$518** | 50 partial | $418 | $100 | MCO<->GUA | 2026-12-10 -> 2026-12-30 | 20 | American | 2 | stale |
-| 26 | **$851** | 92 ideal | $752 | $99 | DEN->GUA / GUA->IAH | 2026-12-09 -> 2026-12-30 | 21 | American, JetBlue | 2 | stale |
+| 18 | **$496** | 15 cheapest-only | $384 | $112 | LGA->GUA / GUA->BOS | 2027-01-13 -> 2027-02-04 | 22 | Frontier, JetBlue | 2 | stale |
+| 19 | **$498** | 15 cheapest-only | $390 | $108 | RDU->GUA / GUA->BOS | 2027-01-01 -> 2027-01-22 | 21 | Delta, Frontier | 2 | stale |
+| 20 | **$498** | 15 cheapest-only | $360 | $138 | LGA->GUA / GUA->EWR | 2027-01-13 -> 2027-02-06 | 24 | Frontier, Arajet | 2 | guess |
+| 21 | **$507** | 0 cheapest-only | $407 | $100 | MCO<->GUA | 2027-01-13 -> 2027-02-01 | 19 | Avianca | 1 | stale |
+| 22 | **$627** | 50 partial | $532 | $95 | CMH->GUA / GUA->BOS | 2026-12-11 -> 2026-12-30 | 19 | American, United | 3 | stale |
+| 23 | **$630** | 50 partial | $540 | $90 | BUF->GUA / GUA->BOS | 2026-12-11 -> 2026-12-30 | 19 | Delta, United | 3 | stale |
+| 24 | **$640** | 60 close | $545 | $95 | IND->GUA / GUA->BOS | 2026-12-11 -> 2026-12-30 | 19 | American, United | 2 | stale |
+| 25 | **$660** | 45 partial | $547 | $113 | CMH->GUA / GUA->IAH | 2026-12-11 -> 2026-12-31 | 20 | American, Frontier | 3 | stale |
+| 26 | **$700** | 69 close | $587 | $113 | IND->GUA / GUA->IAH | 2026-12-11 -> 2026-12-30 | 19 | American, Frontier | 2 | stale |
